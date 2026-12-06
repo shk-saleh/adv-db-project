@@ -1,0 +1,5 @@
+timestamp_utc,clients,requested_duration_sec,actual_duration_sec,write_concern,successful_operations,failed_operations,throughput_ops_sec,average_latency_ms,p95_latency_ms,read_count,read_avg_ms,read_p95_ms,insert_count,insert_avg_ms,insert_p95_ms,critical_update_count,critical_update_avg_ms,critical_update_p95_ms
+20261206_140343,1,60,60.001,1,32902,0,548.359,1.821,3.086,23037,1.9,3.164,6602,1.55,2.59,3263,1.805,2.996
+20261206_144746,4,60,60.002,1,77245,0,1287.366,3.102,6.155,54017,3.223,6.37,15434,2.728,5.32,7794,3.005,6.072
+20261206_145335,8,60,60.011,1,70970,0,1182.614,6.758,14.65,49744,6.993,14.919,14123,6.133,13.917,7103,6.36,14.042
+20261206_145522,16,60,60.009,1,77348,0,1288.935,12.406,27.338,54174,12.788,27.711,15381,11.411,26.122,7793,11.714,26.004

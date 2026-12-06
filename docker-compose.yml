@@ -1,0 +1,22 @@
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: job-tracker-mongodb
+    restart: unless-stopped
+
+    ports:
+      - "27018:27017"
+
+    volumes:
+      - mongodb_data:/data/db
+      - ./scripts/init.js:/docker-entrypoint-initdb.d/init.js:ro
+
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  mongodb_data:
